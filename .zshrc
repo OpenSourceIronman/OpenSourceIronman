@@ -9,8 +9,8 @@ export ZSH="$HOME/.oh-my-zsh"
 # load a random theme each time oh-my-zsh is loaded, in which case,
 # to know which specific one was loaded, run: echo $RANDOM_THEME
 # See https://github.com/ohmyzsh/ohmyzsh/wiki/Themes
-#ZSH_THEME="apple"
-ZSH_THEME="suvash"
+ZSH_THEME="apple"
+#ZSH_THEME="suvash"
 #ZSH_THEME="robbyrussell"
 
 # Set list of themes to pick from when loading at random
@@ -75,7 +75,8 @@ zstyle ':omz:update' frequency 14
 # Add wisely, as too many plugins slow down shell startup.
 # https://github.com/zsh-users/zsh-autosuggestions/blob/master/INSTALL.md
 # source ~/.zsh/zsh-autosuggestions/zsh-autosuggestions.zsh
-plugins=(git web-search macos zsh-autosuggestions)
+#plugins=(git web-search macos zsh-autosuggestions)
+plugins=(zsh-autosuggestions)
 
 source $ZSH/oh-my-zsh.sh
 
@@ -112,9 +113,9 @@ alias gits="git status"
 alias gita="git add *"
 alias gitc="git commit -m"
 alias gitdiff="git diff > diff.txt"
-alias nano="/usr/bin/nano"  		    # For Linux
+#alias nano="/usr/bin/nano"  		# For Linux
 #alias nano="/opt/homebrew/bin/nano"   	# For MacOS
-alias themes="cd /Users/$HOME/.oh-my-zsh/themes"
+alias themes="cd $HOME/.oh-my-zsh/themes"
 alias cmatrix="cmatrix -b -s"
 
 # Howebrew package manager
